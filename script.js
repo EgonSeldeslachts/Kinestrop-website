@@ -192,58 +192,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // Floating Chat Widget Interactivity
-  const chatWidgetBtn = document.getElementById('chatWidgetBtn');
-  const chatWidgetDrawer = document.getElementById('chatWidgetDrawer');
-  const chatCloseBtn = document.getElementById('chatCloseBtn');
-  const chatOpenBookingBtn = document.getElementById('chatOpenBookingBtn');
-  const chatFaqBtn = document.getElementById('chatFaqBtn');
-
-  if (chatWidgetBtn && chatWidgetDrawer) {
-    const toggleChat = () => {
-      const isActive = chatWidgetDrawer.classList.contains('active');
-      if (isActive) {
-        chatWidgetDrawer.classList.remove('active');
-        chatWidgetDrawer.setAttribute('aria-hidden', 'true');
-      } else {
-        chatWidgetDrawer.classList.add('active');
-        chatWidgetDrawer.setAttribute('aria-hidden', 'false');
-      }
-    };
-
-    chatWidgetBtn.addEventListener('click', toggleChat);
-
-    if (chatCloseBtn) {
-      chatCloseBtn.addEventListener('click', () => {
-        chatWidgetDrawer.classList.remove('active');
-        chatWidgetDrawer.setAttribute('aria-hidden', 'true');
-      });
-    }
-
-    if (chatOpenBookingBtn) {
-      chatOpenBookingBtn.addEventListener('click', () => {
-        chatWidgetDrawer.classList.remove('active');
-        chatWidgetDrawer.setAttribute('aria-hidden', 'true');
-        openBooking();
-      });
-    }
-
-    if (chatFaqBtn) {
-      chatFaqBtn.addEventListener('click', () => {
-        chatWidgetDrawer.classList.remove('active');
-        chatWidgetDrawer.setAttribute('aria-hidden', 'true');
-      });
-    }
-
-    // Close chat drawer on ESC key
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && chatWidgetDrawer.classList.contains('active')) {
-        chatWidgetDrawer.classList.remove('active');
-        chatWidgetDrawer.setAttribute('aria-hidden', 'true');
-      }
-    });
-  }
-
   // GDPR-compliant Two-Click Google Maps Loading
   const loadMapBtn = document.getElementById('loadMapBtn');
   const faqMapContainer = document.getElementById('faqMapContainer');

@@ -889,12 +889,13 @@ body:has(.specialization-subnav-bar) .hero-section {
   position: relative;
 }
 
+.vision-quote-card p.vision-quote-text,
 .vision-quote-card blockquote {
   font-family: var(--font-heading);
   font-size: clamp(1.05rem, 1.8vw, 1.25rem);
   font-weight: 500;
   line-height: 1.65;
-  margin-bottom: 1.35rem;
+  margin-bottom: 0;
   color: #FFFFFF;
 }
 
