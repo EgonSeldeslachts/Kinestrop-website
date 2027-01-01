@@ -30,6 +30,9 @@
   <meta name="twitter:description" content="Moderne en actieve kinesitherapiepraktijk aan de Sint-Coletastraat in Gent.">
   <meta name="twitter:image" content="https://www.kinestrop.be/assets/practice-1.jpg">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="home.css">
   <link rel="icon" type="image/png" href="assets/logo.png">
 
@@ -75,13 +78,13 @@
         "@type": "Person",
         "name": "Egon Seldeslachts",
         "jobTitle": "Kinesitherapeut & Oprichter",
-        "knowsAbout": ["Chronische pijn", "Pijneducatie", "Manuele therapie", "Slaapcoaching (CBT-I & ACT)", "Multidisciplinair Pijncentrum (AZ Ganda)"]
+        "knowsAbout": ["Chronische pijn", "Pijneducatie", "Manuele therapie", "Sportkinesitherapie & oefentherapie", "Slaapcoaching (CBT-I & ACT)", "Multidisciplinair Pijncentrum (AZ Ganda)"]
       },
       {
         "@type": "Person",
         "name": "Duncan Versieck",
         "jobTitle": "Kinesitherapeut (vanaf januari 2027)",
-        "knowsAbout": ["Oefentherapie", "Sportrevalidatie", "Actieve revalidatie", "Manuele therapie in opleiding (IMFT)"]
+        "knowsAbout": ["Sportkinesitherapie", "Oefentherapie", "Sportrevalidatie", "Actieve revalidatie", "Manuele therapie in opleiding (IMFT)"]
       },
       {
         "@type": "Person",
@@ -136,7 +139,7 @@
         "name": "Wat kost een behandeling?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Onze praktijk is gedeconventioneerd (€ 37,00 per behandeling). Patiënten met een verhoogde tegemoetkoming (VT) worden steeds aangerekend volgens de officiële RIZIV-tarieven (€ 31,64 per zitting). Voor huisbezoeken geldt € 3,00 verplaatsingsvergoeding."
+          "text": "Onze praktijk is gedeconventioneerd. Het volledige tarief vóór terugbetaling bedraagt € 40,00 per zitting, of € 32,27 met verhoogde tegemoetkoming (officieel RIZIV-tarief 2027). Dit is niet wat je uiteindelijk zelf betaalt: met een doktersvoorschrift betaalt je ziekenfonds een groot deel automatisch terug via eAttest. Omdat de -25%-regel begin 2027 tijdelijk wegvalt (minstens januari t.e.m. maart), bedraagt de terugbetaling tijdelijk € 26,02 tot € 28,39 (eigen aandeel € 11,61 tot € 13,98); bij herinvoering van de -25%-regel bedraagt de terugbetaling € 19,52 tot € 21,30 (eigen aandeel € 18,70 tot € 20,48). Met verhoogde tegemoetkoming betaalt het ziekenfonds € 29,77 tot € 30,89 terug (eigen aandeel € 1,38 tot € 2,50). Voor huisbezoeken geldt € 4,13 verplaatsingsvergoeding."
         }
       },
       {
@@ -168,7 +171,7 @@
         "name": "Zijn huisbezoeken mogelijk?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Ja, huisbezoeken zijn mogelijk wanneer het om medische of fysieke redenen niet lukt om naar de praktijk te komen, binnen onze vaste zone in Gent (€ 3,00 verplaatsingsvergoeding)."
+          "text": "Ja, huisbezoeken zijn mogelijk wanneer het om medische of fysieke redenen niet lukt om naar de praktijk te komen, binnen onze vaste zone in Gent (€ 4,13 verplaatsingsvergoeding)."
         }
       },
       {
@@ -226,12 +229,12 @@
     <!-- 1. FULL-BLEED 50/50 HERO -->
     <section id="home" class="hero-fullbleed">
       <div class="hero-media-half">
-        <img src="assets/practice-1.jpg" alt="Kine Strop praktijkruimte in Gent met bespreektafel en doorkijk naar de oefenzaal">
+        <img src="assets/practice-1.jpg" alt="Kine Strop praktijkruimte in Gent met bespreektafel en doorkijk naar de oefenzaal" fetchpriority="high" decoding="async">
         <div class="hero-media-tag">
           <div class="hero-mini-avatars">
-            <img src="assets/egon-profile.jpg?v=20260816_crossed_arms" alt="Egon Seldeslachts">
-            <img src="assets/duncan.jpg?v=20261223" alt="Duncan Versieck">
-            <img src="assets/mathias.jpg" alt="Mathias Heene">
+            <img src="assets/egon-profile.jpg?v=20260816_crossed_arms" alt="Egon Seldeslachts" decoding="async">
+            <img src="assets/duncan.jpg?v=20261223" alt="Duncan Versieck" decoding="async">
+            <img src="assets/mathias.jpg" alt="Mathias Heene" decoding="async">
           </div>
           <span><strong>Egon, Duncan &amp; Mathias</strong> · De koffie staat altijd klaar</span>
         </div>
@@ -305,7 +308,10 @@
               <span class="offer-tagline">Uit de pijncirkel</span>
               <h3>Chronische pijn, fibromyalgie &amp; CVS</h3>
               <p>Pijneducatie, energiemanagement (pacing) en zeer geleidelijke heropbouw bij aanhoudende pijn, CVS, fibromyalgie en overprikkeling.</p>
-              <a href="chronische-pijn.html" class="btn btn-outline btn-sm">Lees meer →</a>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.6rem;">
+                <a href="chronische-pijn.html" class="btn btn-outline btn-sm">Chronische pijn →</a>
+                <a href="fibromyalgie-cvs.html" class="btn btn-outline btn-sm">Fibromyalgie &amp; CVS →</a>
+              </div>
             </div>
           </article>
 
@@ -314,7 +320,7 @@
             <div>
               <span class="offer-tagline">Sterker terugkomen</span>
               <h3>Oefentherapie &amp; sportkinesitherapie</h3>
-              <p>Revalidatie na een sportblessure, operatie of overbelasting. Je krijgt bij ons geen standaard oefenschema zonder uitleg mee, maar we zorgen dat je begrijpt wat je lichaam nodig heeft en zo snel mogelijk zelfstandig verder kan.</p>
+              <p>Revalidatie na een sportblessure, operatie of overbelasting. Je krijgt bij ons geen standaard oefenschema zonder uitleg mee, maar we zorgen dat je begrijpt wat je lichaam nodig heeft en zo snel mogelijk zelfstandig verder kan. Voor sportkinesitherapie kan je zeker terecht bij Duncan (een van zijn grote interesses), en ook bij Egon.</p>
               <a href="oefentherapie-sportkinesitherapie-gent.html" class="btn btn-outline btn-sm">Lees meer →</a>
             </div>
           </article>
@@ -351,7 +357,7 @@
       </div>
 
       <div class="split-photo-col">
-        <img src="assets/practice-5.jpg" alt="Oefenzaal bij Kine Strop met kunstgrasloper en krachttoestellen">
+        <img src="assets/practice-5.jpg" alt="Oefenzaal bij Kine Strop met kunstgrasloper en krachttoestellen" loading="lazy" decoding="async">
       </div>
     </section>
 
@@ -398,14 +404,14 @@
         <!-- Egon -->
         <article class="team-row">
           <div class="team-photo-large">
-            <img src="assets/egon-profile.jpg?v=20260816_crossed_arms" alt="Egon Seldeslachts - Kinesitherapeut &amp; Manueel Therapeut">
+            <img src="assets/egon-profile.jpg?v=20260816_crossed_arms" alt="Egon Seldeslachts - Kinesitherapeut &amp; Manueel Therapeut" loading="lazy" decoding="async">
           </div>
           <div>
             <span class="team-role">Oprichter · Kinesitherapeut &amp; manueel therapeut</span>
             <h3>Egon Seldeslachts</h3>
             <div class="team-copy-split">
               <p class="team-bio">
-                In mijn begeleiding draait alles om rust, heldere uitleg en samen zoeken wat werkt. Ik geloof niet in snelle wondermiddeltjes of strakke schema's die niet bij je dagelijks leven passen, wel in goed luisteren en stap voor stap opbouwen op jouw tempo. Naast algemene en manuele kinesitherapie heb ik me de laatste jaren sterk verdiept in aanhoudende pijn en slaap. Vanaf 11 januari 2027 werk ik daarnaast deeltijds in het Multidisciplinair Pijncentrum van AZ Ganda en zet ik mij via KG vzw en ELZ Gent in voor sterke eerstelijnszorg in Gent.
+                In mijn begeleiding draait alles om rust, heldere uitleg en samen zoeken wat werkt. Ik geloof niet in snelle wondermiddeltjes of strakke schema's die niet bij je dagelijks leven passen, wel in goed luisteren en stap voor stap opbouwen op jouw tempo. Naast algemene, sport- en manuele kinesitherapie heb ik me de laatste jaren sterk verdiept in aanhoudende pijn en slaap. Vanaf 11 januari 2027 werk ik daarnaast deeltijds in het Multidisciplinair Pijncentrum van AZ Ganda en zet ik mij via KG vzw en ELZ Gent in voor sterke eerstelijnszorg in Gent.
               </p>
               <div class="team-creds">
                 <ul>
@@ -428,7 +434,7 @@
         <article class="team-row team-row-reverse">
           <div class="team-photo-large">
             <span class="team-photo-pill">Nieuw vanaf januari 2027</span>
-            <img src="assets/duncan.jpg?v=20261223" alt="Duncan Versieck - Kinesitherapeut">
+            <img src="assets/duncan.jpg?v=20261223" alt="Duncan Versieck - Kinesitherapeut" loading="lazy" decoding="async">
           </div>
           <div>
             <span class="team-role">Kinesitherapeut</span>
@@ -439,7 +445,7 @@
               </p>
               <div class="team-creds">
                 <ul>
-                  <li>Oefentherapie &amp; sportrevalidatie</li>
+                  <li>Sportkinesitherapie &amp; oefentherapie</li>
                   <li>Actieve revalidatie</li>
                   <li>Manuele therapie i.o. (IMFT)</li>
                 </ul>
@@ -455,7 +461,7 @@
         <article class="team-row">
           <div class="team-photo-large">
             <span class="team-photo-pill">Tot eind januari 2027</span>
-            <img src="assets/mathias.jpg?v=20260816_landscape" alt="Mathias Heene - Kinesitherapeut &amp; Manueel Therapeut">
+            <img src="assets/mathias.jpg?v=20260816_landscape" alt="Mathias Heene - Kinesitherapeut &amp; Manueel Therapeut" loading="lazy" decoding="async">
           </div>
           <div>
             <span class="team-role">Kinesitherapeut &amp; manueel therapeut</span>
@@ -492,27 +498,27 @@
 
       <div class="gallery-edge-grid">
         <div class="gallery-item">
-          <img src="assets/practice-2.jpg" alt="Actieve oefenzaal met revalidatie- en krachttoestellen" data-caption="Actieve oefenzaal met revalidatie- en krachttoestellen">
+          <img src="assets/practice-2.jpg" alt="Actieve oefenzaal met revalidatie- en krachttoestellen" data-caption="Actieve oefenzaal met revalidatie- en krachttoestellen" loading="lazy" decoding="async">
           <div class="gallery-hover"><span>Oefenzaal &amp; krachttoestellen</span></div>
         </div>
         <div class="gallery-item">
-          <img src="assets/practice-3.jpg" alt="Individuele behandelruimte met behandelbank" data-caption="Individuele behandelruimte met behandelbank">
+          <img src="assets/practice-3.jpg" alt="Individuele behandelruimte met behandelbank" data-caption="Individuele behandelruimte met behandelbank" loading="lazy" decoding="async">
           <div class="gallery-hover"><span>Individuele behandelruimte</span></div>
         </div>
         <div class="gallery-item">
-          <img src="assets/practice-4.jpg" alt="Comfortabele wachtruimte" data-caption="Comfortabele wachtruimte">
+          <img src="assets/practice-4.jpg" alt="Comfortabele wachtruimte" data-caption="Comfortabele wachtruimte" loading="lazy" decoding="async">
           <div class="gallery-hover"><span>Wachtruimte</span></div>
         </div>
         <div class="gallery-item">
-          <img src="assets/practice-6.jpg" alt="Onthaalhoek met bespreektafel en gang" data-caption="Onthaalhoek met bespreektafel en gang">
+          <img src="assets/practice-6.jpg" alt="Onthaalhoek met bespreektafel en gang" data-caption="Onthaalhoek met bespreektafel en gang" loading="lazy" decoding="async">
           <div class="gallery-hover"><span>Onthaalhoek</span></div>
         </div>
         <div class="gallery-item">
-          <img src="assets/practice-7.jpg" alt="Behandelruimte met behandelbank" data-caption="Behandelruimte met behandelbank">
+          <img src="assets/practice-7.jpg" alt="Behandelruimte met behandelbank" data-caption="Behandelruimte met behandelbank" loading="lazy" decoding="async">
           <div class="gallery-hover"><span>Tweede behandelruimte</span></div>
         </div>
         <div class="gallery-item">
-          <img src="assets/practice-1.jpg" alt="Onthaal en bespreektafel met doorkijk naar de oefenzaal" data-caption="Onthaal en bespreektafel met doorkijk naar de oefenzaal">
+          <img src="assets/practice-1.jpg" alt="Onthaal en bespreektafel met doorkijk naar de oefenzaal" data-caption="Onthaal en bespreektafel met doorkijk naar de oefenzaal" loading="lazy" decoding="async">
           <div class="gallery-hover"><span>Onthaal &amp; doorkijk</span></div>
         </div>
       </div>
@@ -657,7 +663,7 @@
               </button>
               <div class="faq-answer">
                 <div class="faq-answer-inner">
-                  <p>Ja, huisbezoeken zijn mogelijk wanneer het om medische of fysieke redenen niet lukt om naar de praktijk te komen. We komen aan huis binnen onze vaste zone in Gent (€ 3,00 verplaatsingsvergoeding).</p>
+                  <p>Ja, huisbezoeken zijn mogelijk wanneer het om medische of fysieke redenen niet lukt om naar de praktijk te komen. We komen aan huis binnen onze vaste zone in Gent (€ 4,13 verplaatsingsvergoeding).</p>
                   <div class="faq-map-box" id="faqMapBox">
                     <p style="font-size: 0.86rem; color: var(--ink-muted); margin-bottom: 0.85rem;">Om je privacy te beschermen wordt deze Google Kaart pas geladen na jouw klik.</p>
                     <div style="display: flex; gap: 0.65rem; justify-content: center; flex-wrap: wrap;">
@@ -691,8 +697,10 @@
       <div id="tarieven" class="tariffs-full">
         <div>
           <span class="eyebrow">Transparante zorg</span>
-          <h2>Tarieven &amp; RIZIV-conventie</h2>
-          <p>Onze praktijk is gedeconventioneerd. Voor patiënten zonder verhoogde tegemoetkoming geldt een vast honorarium van € 37,00 per behandelzitting. Patiënten met een verhoogde tegemoetkoming (VT) worden steeds aangerekend volgens de officiële RIZIV-tarieven (€ 31,64 per zitting). Zo blijft kwalitatieve kinesitherapie voor iedereen toegankelijk. Voor huisbezoeken geldt een verplaatsingsvergoeding van € 3,00.</p>
+          <h2>Tarieven &amp; terugbetaling</h2>
+          <p>Onze praktijk is gedeconventioneerd. Het tarief per standaardzitting bedraagt € 40,00, of € 32,27 als je recht hebt op verhoogde tegemoetkoming (officieel RIZIV-tarief 2027). Voor huisbezoeken geldt een verplaatsingsvergoeding van € 4,13.</p>
+          <p style="margin-top: 0.85rem;">Deze bedragen zijn het volledige tarief vóór terugbetaling, dus niet wat je uiteindelijk zelf betaalt. Met een doktersvoorschrift stort je ziekenfonds een groot deel automatisch terug op je rekening via eAttest. Je betaalt uiteindelijk enkel het resterende eigen aandeel (afhankelijk van je aandoening en statuut).</p>
+          <p style="margin-top: 0.85rem; font-size: 0.9rem; color: var(--ink-muted);"><strong>Goed om te weten (2027):</strong> door het nieuwe RIZIV-akkoord valt de -25%-regel voor gedeconventioneerde kinesitherapeuten bij de start van 2027 tijdelijk weg (minstens januari t.e.m. maart). Daardoor krijg je in die periode tijdelijk meer terug van je ziekenfonds. Ons praktijktarief blijft het hele jaar door ongewijzigd op € 40,00.</p>
           <div class="tariff-actions">
             <a href="assets/tarieven-in-de-praktijk.html" target="_blank" class="btn btn-primary btn-sm">Tarievenoverzicht ↗</a>
             <a href="https://www.riziv.fgov.be/nl/themas/kost-terugbetaling/door-ziekenfonds/individuele-verzorging/honoraires/Paginas/kine-nl.aspx" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Officiële RIZIV-tabel ↗</a>
@@ -702,13 +710,24 @@
         <div class="tariff-pair">
           <div class="tariff-block">
             <div class="tariff-label">Standaardtarief</div>
-            <div class="tariff-price">€ 37,00</div>
-            <div class="tariff-sub">Per zitting · eAttest automatische terugbetaling</div>
+            <div class="tariff-price">€ 40,00</div>
+            <div class="tariff-sub">Vast tarief per zitting (30 min), vóór terugbetaling</div>
+            <div class="tariff-reimburse">
+              <div><strong>Tijdelijk (jan–mrt 2027, zonder -25%-regel):</strong> terugbetaling € 26,02 tot € 28,39 (via eAttest)</div>
+              <div class="tariff-net">Je betaalt zelf € 11,61 tot € 13,98</div>
+              <div style="margin-top: 0.45rem; padding-top: 0.45rem; border-top: 1px solid var(--surface-line);"><strong>Bij herinvoering -25%-regel (verwacht vanaf april):</strong> terugbetaling € 19,52 tot € 21,30</div>
+              <div class="tariff-net">Je betaalt zelf € 18,70 tot € 20,48</div>
+            </div>
           </div>
           <div class="tariff-block">
             <div class="tariff-label">Verhoogde tegemoetkoming</div>
-            <div class="tariff-price">€ 31,64</div>
-            <div class="tariff-sub">Officieel RIZIV-conventietarief</div>
+            <div class="tariff-price">€ 32,27</div>
+            <div class="tariff-sub">Officieel RIZIV-tarief 2027 per zitting, vóór terugbetaling</div>
+            <div class="tariff-reimburse">
+              <div>Terugbetaling ziekenfonds: € 29,77 tot € 30,89 (via eAttest)</div>
+              <div class="tariff-net">Je betaalt zelf € 1,38 tot € 2,50</div>
+              <div style="margin-top: 0.45rem; padding-top: 0.45rem; border-top: 1px solid var(--surface-line); color: var(--ink-muted);">Voor verhoogde tegemoetkoming geldt steeds het officiële RIZIV-tarief (de -25%-regel is hier nooit van toepassing).</div>
+            </div>
           </div>
         </div>
       </div>
@@ -716,7 +735,7 @@
       <!-- Lokale partner: Groepspraktijk Gent -->
       <div id="partners" class="partner-full-strip">
         <div class="partner-full-brand">
-          <img src="assets/groepspraktijk-gent-logo.png" alt="Groepspraktijk Gent logo" class="partner-logo">
+          <img src="assets/groepspraktijk-gent-logo.png" alt="Groepspraktijk Gent logo" class="partner-logo" loading="lazy" decoding="async">
           <div>
             <div style="font-size: 0.74rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 0.25rem;">Multidisciplinaire samenwerking</div>
             <h4 style="margin-bottom: 0.25rem;">Groepspraktijk Gent</h4>
@@ -794,7 +813,7 @@
     <div class="footer-grid">
       <div>
         <div class="footer-brand">
-          <img src="assets/logo.png" alt="Kine Strop logo">
+          <img src="assets/logo.png" alt="Kine Strop logo" loading="lazy" decoding="async">
           <span>Kine Strop</span>
         </div>
         <p class="footer-desc">Kinesitherapie &amp; pijncoaching in Gent. Een persoonlijke, menselijke en actieve benadering van lichamelijke klachten en chronische pijn.</p>

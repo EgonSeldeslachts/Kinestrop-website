@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /efic/
+
+Sitemap: https://www.kinestrop.be/sitemap.xml
